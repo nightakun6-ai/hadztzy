@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fahad Abdul Aziz | Personal Profile</title>
+
+  <!-- Google Fonts untuk tampilan modern -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome untuk ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- File CSS terpisah -->
+  <link rel="stylesheet" href="hadz.css" />
+</head>
+<body>
+
+  <!-- Navigasi Utama -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Night<span>.</span></a>
+
+      <nav class="nav-menu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#skills" class="nav-link">Skill</a></li>
+          <li><a href="#contact" class="nav-link">Contact Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Home -->
+    <section id="home" class="section hero-section">
+      <!-- Dekorasi latar belakang halus -->
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <!-- Kolom Foto & Elemen Melayang -->
+        <div class="hero-visual">
+          <div class="hero-frame-accent" aria-hidden="true"></div>
+
+          <div class="hero-image-wrapper">
+            <img
+              src="1775223662301.jpg"
+              alt="Foto profil Fahad Abdul Aziz"
+              class="hero-image"
+            />
+            <div class="hero-photo-caption">
+              <span class="caption-dot"></span>
+              <span>@azis_night</span>
+            </div>
+          </div>
+
+          <!-- Floating Badge 1 -->
+          <div class="hero-float-badge badge-top">
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
+            <span>HTML &amp; CSS</span>
+          </div>
+
+          <!-- Floating Badge 2 -->
+          <div class="hero-float-badge badge-bottom">
+            <i class="fa-solid fa-chess-knight" aria-hidden="true"></i>
+            <span>Sport &amp; Strategy</span>
+          </div>
+        </div>
+
+        <!-- Kolom Teks Perkenalan -->
+        <div class="hero-content">
+          <div class="hero-badge-status">
+            <span class="status-pulse"></span>
+            <span>Halo, perkenalkan saya</span>
+          </div>
+
+          <h1 class="hero-name">
+            Fahad <span class="hero-name-highlight">Abdul Aziz</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Selamat datang di halaman profil pribadi saya. Tempat berbagi cerita singkat seputar ketertarikan di bidang web, kegiatan organisasi, olahraga, dan hal-hal seru lainnya.
+          </p>
+
+          <!-- Tag Minat Singkat -->
+          <div class="hero-tags" aria-label="Sorotan minat">
+            <span class="hero-tag"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Web Enthusiast</span>
+            <span class="hero-tag"><i class="fa-solid fa-hand-holding-medical" aria-hidden="true"></i> PMR &amp; Pramuka</span>
+            <span class="hero-tag"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Badminton &amp; Catur</span>
+          </div>
+
+          <!-- Tombol Aksi -->
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">
+              <span>Tentang Saya</span>
+              <i class="fa-solid fa-arrow-right btn-icon" aria-hidden="true"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Hubungi Saya</span>
+            </a>
+          </div>
+
+          <!-- Ringkasan Singkat -->
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="highlight-value">07+</span>
+              <span class="highlight-label">Skill &amp; Minat</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-value">Aktif</span>
+              <span class="highlight-label">Organisasi &amp; Tim</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-value">Terbuka</span>
+              <span class="highlight-label">Kolaborasi &amp; Relasi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indikator Scroll ke Bawah -->
+      <a href="#about" class="hero-scroll-cue" aria-label="Gulir ke bagian About Me">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Jelajahi Profil</span>
+      </a>
+    </section>
+
+    <!-- Section 2: About Me (Silakan isi bagian ini sesuai cerita kamu) -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Perkenalan</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-card">
+          <p class="about-text">
+            <!-- Tulis perkenalan singkat tentang diri kamu di sini -->
+Halo, perkenalkan nama saya Aziz. Saya berasal dari Indramayu dan saat ini merupakan siswa kelas XI jurusan Teknik Jaringan Komputer dan Telekomunikasi (TJKT). Saya memiliki ketertarikan di bidang teknologi, khususnya jaringan komputer dan pemrograman. Senang bisa berkenalan dengan kalian.          </p>
+          <p class="about-text">
+            <!-- Tambahkan paragraf kedua jika perlu -->
+             saya juga aktif dalam kegiatan organisasi di sekolah, seperti PMR (Palang Merah Remaja) dan Pramuka. Selain itu, saya memiliki minat dalam olahraga, terutama badminton dan catur. Saya percaya bahwa kombinasi antara kemampuan teknis, keterampilan organisasi, dan minat olahraga dapat membantu saya berkembang secara holistik.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Skill & Minat -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Kemampuan &amp; Minat</span>
+          <h2 class="section-title">Skill</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- 1. HTML -->
+          <div class="skill-card">
+            <i class="fa-brands fa-html5 skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">HTML</span>
+          </div>
+
+          <!-- 2. CSS -->
+          <div class="skill-card">
+            <i class="fa-brands fa-css3-alt skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">CSS</span>
+          </div>
+
+          <!-- 3. PMR (Palang Merah Remaja) -->
+          <div class="skill-card">
+            <i class="fa-solid fa-kit-medical skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">PMR</span>
+            <span class="skill-desc">Palang Merah Remaja</span>
+          </div>
+
+          <!-- 4. Pramuka -->
+          <div class="skill-card">
+            <i class="fa-solid fa-campground skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">Pramuka</span>
+          </div>
+
+          <!-- 5. Badminton -->
+          <div class="skill-card">
+            <svg class="skill-icon skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 18l-2 3h4l-2-3z" />
+              <path d="M10 18L6 6l6 2 6-2-4 12" />
+              <path d="M9 12h6" />
+            </svg>
+            <span class="skill-name">Badminton</span>
+          </div>
+
+          <!-- 6. Catur -->
+          <div class="skill-card">
+            <i class="fa-solid fa-chess skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">Catur</span>
+          </div>
+
+          <!-- 7. Game -->
+          <div class="skill-card">
+            <i class="fa-solid fa-gamepad skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">Game</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Contact Me -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Terhubung Dengan Saya</span>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Instagram -->
+          <a
+            href="https://www.instagram.com/azis_night/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+            aria-label="Instagram @azis_night"
+          >
+            <i class="fa-brands fa-instagram contact-icon" aria-hidden="true"></i>
+            <div class="contact-info">
+              <span class="contact-platform">Instagram</span>
+              <span class="contact-handle">@azis_night</span>
+            </div>
+          </a>
+
+          <!-- WhatsApp -->
+          <a
+            href="https://wa.me/628968645405"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+            aria-label="WhatsApp 08968645405"
+          >
+            <i class="fa-brands fa-whatsapp contact-icon" aria-hidden="true"></i>
+            <div class="contact-info">
+              <span class="contact-platform">WhatsApp</span>
+              <span class="contact-handle">+62 896-8645-405</span>
+            </div>
+          </a>
+
+          <!-- TikTok -->
+          <a
+            href="https://www.tiktok.com/@night.azis"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+            aria-label="TikTok @night.azis"
+          >
+            <i class="fa-brands fa-tiktok contact-icon" aria-hidden="true"></i>
+            <div class="contact-info">
+              <span class="contact-platform">TikTok</span>
+              <span class="contact-handle">@night.azis</span>
+            </div>
+          </a>
+
+          <!-- Facebook -->
+          <a
+            href="https://www.facebook.com/share/1EU38KV4n2/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+            aria-label="Facebook hadz ryan"
+          >
+            <i class="fa-brands fa-facebook contact-icon" aria-hidden="true"></i>
+            <div class="contact-info">
+              <span class="contact-platform">Facebook</span>
+              <span class="contact-handle">hadz ryan</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Fahad Abdul Aziz. Dibuat dengan HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
